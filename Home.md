@@ -1,4 +1,4 @@
-Welcome to the 01-guidance wiki!
+Welcome to the BLM 01-guidance wiki!  This is the jump-off point for all guidance related to software development in the BLM where GitHub will be used as the version control system.
 
 [Government best practices](http://government.github.io/best-practices/)
 
