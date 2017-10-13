@@ -1,7 +1,8 @@
 Welcome to the BLM 01-guidance wiki! This is the jump-off point for all guidance related to software development in the BLM where GitHub will be used as the version control system and/or for developers to "socialize".  Note the main DOI repository is at https://github.com/usinterior/
 
 **Why is Github needed within BLM?**  
-Per [Federal Source Code policy M-16-21](https://code.gov/#/policy-guide/policy/introduction) , if it is determined that custom-built software needs to be written, open-source software must be considered to perpetuate both transparency and Government-wide code reuse.  This policy includes provisions requiring agencies to start storing new code on Code.gov and to also maintain code inventories there.
+
+Per [Policies for Federal Agency Public Websites and Digital Services M-17-06](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2017/m-17-06.pdf) and [Federal Source Code policy M-16-21](https://code.gov/#/policy-guide/policy/introduction) , if it is determined that custom-built software needs to be written, open-source software must be considered to perpetuate both transparency and Government-wide code reuse.  This policy includes provisions requiring agencies to start storing new code on Code.gov and to also maintain code inventories there.
 
 [PIA](http://www.doi.gov/ocio/information_assurance/privacy/upload/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub
 
