@@ -20,7 +20,7 @@ Once you have a GitHub account, send an email to dfinnefrock@blm.gov and request
 ***
 **How does GitHub work?**
 ***
-Training on the use of Github is beyond the scope of this set of guidance, however, more info can be found [here.](https://guides.github.com/activities/hello-world/)
+Training on the use of Github is beyond the scope of this set of guidance, however, more info can be found on the [official GitHub Youtube channel](https://www.youtube.com/githubguides)
 ***
 **Other guidance**  
 ***
