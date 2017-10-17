@@ -12,7 +12,7 @@ In addition to previous policies on [Paperwork Elimination](https://www.whitehou
 ***
 Accounts in Github are free and personal.  If you don't already have an account, it is recommended that your account username be your BLM username followed by a hyphen, followed by lowercase "blm". For example: "jdoe-blm".
 
-Once you have an account, associate your official BLM email address with your GitHub account. This can be done by using either your existing or newly-created account.  Be sure your official email address is public. Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official BLM email address (username@blm.gov).  
+Once you have an account, associate your official BLM email address with your GitHub account.  This can be done by using either your existing or newly-created account.  Be sure your official email address is public.  Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official BLM email address (username@blm.gov).  
 
 **Join the BLM Organization on GitHub**  
 
