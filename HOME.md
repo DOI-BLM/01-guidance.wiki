@@ -12,11 +12,12 @@ Getting Started
 ***
 If you do not yet have an account, you can create a free account. All GitHub accounts are personal, but if you have no preference, it is recommended your account username be your USGS username followed by a hyphen, followed by lowercase "usgs". For example: "jdoe-usgs".
 
-Associate your official USGS email address with your GitHub account. This can be done using the newly-created account (above) if you did not previously have one, or it can be your old account if you have been on GitHub previously. Be sure your official email address is public. Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official USGS email address.
+Associate your official USGS email address with your GitHub account. This can be done using the newly-created account (above) if you did not previously have one, or it can be your old account if you have been on GitHub previously. Be sure your official email address is public. Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official USGS email address.  
+
 **Join the BLM Organization on GitHub**
 Once you have a GitHub account, send an email to dfinnefrock@blm.gov and request to join the BLM organization.  Include your GitHub account name - especially when your account does not match your BLM username.  Once your organization administrator approves your membership, he will invite you to join the BLM organization.  Once you have accepted the invitation, publicize your membership as follows.
 ***
-Other guidance can be found here:  
+**Other guidance**  
 ***
 [PIA](http://www.doi.gov/ocio/information_assurance/privacy/upload/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub
 
