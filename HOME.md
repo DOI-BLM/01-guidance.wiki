@@ -20,6 +20,7 @@ Once you have a GitHub account, send an email to dfinnefrock@blm.gov and request
 ***
 **Other guidance**  
 ***
+[How to get started with GitHub?[(https://guides.github.com/activities/hello-world/)
 [PIA](http://www.doi.gov/ocio/information_assurance/privacy/upload/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub
 
 [Government best practices](http://government.github.io/best-practices/) - _Note this is for Governmental entities of any size (national/federal, state, local, and municipal) and for any country_
