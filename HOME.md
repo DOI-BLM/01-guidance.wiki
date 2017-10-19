@@ -26,7 +26,10 @@ Training on the use of Github is beyond the scope of this set of guidance, howev
 ***
 [PIA](http://www.doi.gov/ocio/information_assurance/privacy/upload/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub
 
-[Code Review Guidelines](https://github.com/cfpb/development/blob/master/code-reviews.md)
+[Code Review Guidelines](https://github.com/cfpb/development/blob/master/code-reviews.md)  
+
+[Government Best Practices for open source using GitHub from 18f](https://www.digitalgov.gov/2013/11/06/github-for-government/)  
+
 [Government Best Practices 1](https://github.com/government/best-practices)
 
 [Government best practices 2](http://government.github.io/best-practices/) - _Note this is for Governmental entities of any size (national/federal, state, local, and municipal) and for any country_
