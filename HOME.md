@@ -25,7 +25,8 @@ Training on the use of Github is beyond the scope of this set of guidance, howev
 **Other guidance**  
 ***
 [Privacy Impact Assessment](http://www.doi.gov/ocio/information_assurance/privacy/upload/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub  
-[Terms Of Service](https://help.github.com/articles/amendment-to-github-terms-of-service-applicable-to-u-s-federal-government-users/)
+  
+[Terms Of Service](https://help.github.com/articles/amendment-to-github-terms-of-service-applicable-to-u-s-federal-government-users/) - _Agreement between GitHub, Inc. and U.S. federal government users_ 
 
 [Code Review Guidelines](https://github.com/cfpb/development/blob/master/code-reviews.md)  
 
