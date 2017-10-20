@@ -33,6 +33,8 @@ Training on the use of Github is beyond the scope of this set of guidance, howev
   
 [Terms Of Service](https://help.github.com/articles/amendment-to-github-terms-of-service-applicable-to-u-s-federal-government-users/) - Agreement between GitHub, Inc. and U.S. federal government users 
 
+[BLM Source Code Policy](https://github.com/DOI-BLM/01-guidance/wiki/BLM-Source-Code-Policy)  
+
 [Code Review Guidelines](https://github.com/cfpb/development/blob/master/code-reviews.md)  
 
 [Government Best Practices for open source using GitHub from 18f](https://www.digitalgov.gov/2013/11/06/github-for-government/)  
