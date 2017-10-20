@@ -20,14 +20,14 @@ Once you have a GitHub account, send an email to dfinnefrock@blm.gov and request
   
 **Join the Government Organization on GitHub**
 
-Another good idea once that’s done is to join the GitHub Government organization by pointing your favorite browser to https://government-community.githubapp.com. You should be automatically added to this organization and can head to https://github.com/government at any time to get started. If you’re having issues joining the community, email government@github.com.
+Another good idea once that’s done is to join the GitHub Government organization by pointing your favorite browser to https://government-community.githubapp.com. You should be automatically added to this organization and can head to https://github.com/government at any time to get started. If you’re having issues joining the community, email government@github.com.  More information can be found [here](https://github.com/government/welcome).
 
 ***
 **How does GitHub work?**
 ***
 Training on the use of Github is beyond the scope of this set of guidance, however, more info can be found on the [official GitHub Youtube channel](https://www.youtube.com/githubguides)
 ***
-**Other guidance**  
+**Other Guidance**  
 ***
 [Privacy Impact Assessment](http://www.doi.gov/ocio/information_assurance/privacy/upload/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub  
   
