@@ -17,6 +17,7 @@ Once you have an account, associate your official BLM email address with your Gi
 **Join the BLM Organization on GitHub**  
 
 Once you have a GitHub account, send an email to dfinnefrock@blm.gov and request to join the BLM organization, which can be found at [https://github.com/DOI-BLM](https://github.com/DOI-BLM).  Include your GitHub account name - especially when your account does not match your BLM username.  Once your organization administrator approves your membership, he will invite you to join the BLM organization.  Once you have accepted the invitation, publicize your membership [as follows](https://help.github.com/articles/publicizing-or-hiding-organization-membership/).  
+  
 **Join the Government Organization on GitHub**
 
 Another good idea once that’s done is to join the GitHub Government organization by pointing your favorite browser to https://government-community.githubapp.com. You should be automatically added to this organization and can head to https://github.com/government at any time to get started. If you’re having issues joining the community, email government@github.com.
