@@ -1,4 +1,4 @@
-From the [Consumer Financial Protection Bureau Open Source Portal](https://cfpb.github.io/source-code-policy/)
+From the [Consumer Financial Protection Bureau Open Source Portal](https://cfpb.github.io/)
 
 BLM Source Code Policy
 1.	USE OF EXTERNAL OPEN SOURCE SOFTWARE
