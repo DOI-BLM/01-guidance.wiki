@@ -22,4 +22,6 @@ b.	While these considerations may be relevant, they may not be the overriding dr
  .	The author of the code in question determines that the code is too crude to merit distribution or provide value to the broader community.
 a.	The Government does not have the rights to reproduce and release the item. The Government has public release rights when the software is developed by Government personnel, when the Government receives “unlimited rights” in software developed by a contractor at Government expense, or when pre-existing OSS is modified by or for the Government.
 b.	The public release of the item is restricted by other law or regulation, such as the Export Administration Regulations or the International Traffic in Arms Regulation.
-c.	BLM cybersecurity staff determine that the public release of such code would pose an unacceptable risk to BLM’s operational security.
+c.	BLM cybersecurity staff determine that the public release of such code would pose an unacceptable risk to BLM’s operational security.  
+
+[From the Consumer Financial Protection Bureau](https://cfpb.github.io/source-code-policy/)
