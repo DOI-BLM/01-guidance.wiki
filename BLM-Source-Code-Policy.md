@@ -1,3 +1,5 @@
+From the [Consumer Financial Protection Bureau Open Source Portal](https://cfpb.github.io/source-code-policy/)
+
 BLM Source Code Policy
 1.	USE OF EXTERNAL OPEN SOURCE SOFTWARE
 1.	“Open Source Software” (OSS) is software that allows its recipients to modify and redistribute the source code; as such, “open source” is a copyright and distribution framework and makes no implications regarding technical support or indemnification. In almost all cases, OSS meets the definition of “commercial computer software” and shall be given appropriate statutory preference in accordance with 41 USC 264B (reference (b)) (see also FAR 2.101(b), 12_1.html 12.000, 12.101 (reference (c))).
@@ -24,4 +26,4 @@ a.	The Government does not have the rights to reproduce and release the item. Th
 b.	The public release of the item is restricted by other law or regulation, such as the Export Administration Regulations or the International Traffic in Arms Regulation.
 c.	BLM cybersecurity staff determine that the public release of such code would pose an unacceptable risk to BLM’s operational security.  
 
-[From the Consumer Financial Protection Bureau](https://cfpb.github.io/source-code-policy/)
+
