@@ -11,9 +11,13 @@ b. Executive agencies, including BLM, are required to conduct market research wh
 a.	There are several positive aspects of OSS that should compel BLM to seek out OSS when conducting market research on software for Bureau-wide use:  
 
 i.	Publicly available source code enables continuous and broad peer review that ensures rigorous security and reliability. Specifically, this process encourages the identification and elimination of defects that might otherwise go unrecognized by a more limited core development team.
+
 ii.	The unrestricted ability to modify software source code enables BLM to respond more rapidly to constantly changing missions and markets, and is critical to BLM’s ability to create new tools and keep pace with industry.
+
 iii.	Using OSS instead of proprietary software may reduce reliance on a particular software developer or vendor. OSS can be operated and maintained by multiple vendors, thus reducing barriers to entry and exit.
+
 iv.	Open source licenses do not restrict who can use the software or the endeavors in which the software can be used. This allows BLM to endlessly reuse existing OSS-based products to satisfy new needs quickly and secure substantial cost savings for the Bureau.
+
 v.	Since the monetary cost of OSS typically lies in support and maintenance as opposed to licensing, OSS can provide a cost advantage in situations where many copies of the software may be required, and can mitigate risk of cost growth due to licensing in situations where the total number of users may not be known in advance.
 vi.	By sharing the responsibility for maintenance of OSS with other users, BLM can benefit by reducing the total cost of ownership for software, particularly compared with software for which BLM has sole responsibility for maintenance (e.g., GOTS).
 vii.	OSS is particularly suitable for rapid prototyping and experimentation, where the ability to “test drive” the software with minimal costs and administrative delays can be important.
