@@ -8,13 +8,13 @@ a. “Open Source Software” (OSS) is software that allows its recipients to mo
 
 b. Executive agencies, including BLM, are required to conduct market research when preparing for the procurement of products or services by 41 USC Sec. 253a (reference (e)) (see also FAR 10.001. Market research for software should include OSS.  
 
-a.	There are several positive aspects of OSS that should compel BLM to seek out OSS when conducting market research on software for Bureau-wide use:  
+  a.	There are several positive aspects of OSS that should compel BLM to seek out OSS when conducting market research on software for Bureau-wide use:  
 
-i.	Publicly available source code enables continuous and broad peer review that ensures rigorous security and reliability. Specifically, this process encourages the identification and elimination of defects that might otherwise go unrecognized by a more limited core development team.
+    i.	Publicly available source code enables continuous and broad peer review that ensures rigorous security and reliability. Specifically, this process encourages the identification and elimination of defects that might otherwise go unrecognized by a more limited core development team.
 
-ii.	The unrestricted ability to modify software source code enables BLM to respond more rapidly to constantly changing missions and markets, and is critical to BLM’s ability to create new tools and keep pace with industry.
+    ii.	The unrestricted ability to modify software source code enables BLM to respond more rapidly to constantly changing missions and markets, and is critical to BLM’s ability to create new tools and keep pace with industry.
 
-iii.	Using OSS instead of proprietary software may reduce reliance on a particular software developer or vendor. OSS can be operated and maintained by multiple vendors, thus reducing barriers to entry and exit.
+    iii.	Using OSS instead of proprietary software may reduce reliance on a particular software developer or vendor. OSS can be operated and maintained by multiple vendors, thus reducing barriers to entry and exit.
 
 iv.	Open source licenses do not restrict who can use the software or the endeavors in which the software can be used. This allows BLM to endlessly reuse existing OSS-based products to satisfy new needs quickly and secure substantial cost savings for the Bureau.
 
