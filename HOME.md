@@ -37,7 +37,7 @@ Training on the use of Github is beyond the scope of this set of guidance, howev
 
 [18F Source Code Policy](https://github.com/18F/open-source-policy/blob/master/policy.md)
 
-[Code Review Guidelines](https://github.com/cfpb/development/blob/master/code-reviews.md)  
+[Code Review Guidelines](https://github.com/DOI-BLM/development/blob/master/code-reviews.md)  
 
 [Government Best Practices for open source using GitHub from 18f](https://www.digitalgov.gov/2013/11/06/github-for-government/)  
 
