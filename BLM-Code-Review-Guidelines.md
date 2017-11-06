@@ -1,6 +1,6 @@
 # Code Review Guide
 
-> A friendly guide for reviewing code--and not each other--at BLM.
+> A friendly guide for reviewing code--and not each other--at BLM.  From the Consumer Financial Protection Bureau.
 
 ## Why reviews?
 
