@@ -21,7 +21,7 @@ Once you have an account, associate your official BLM email address with your Gi
 
 Once you have a GitHub account, send an email to blm_github_admin@blm.gov and request to join the BLM organization, which can be found at [https://github.com/DOI-BLM](https://github.com/DOI-BLM).  Include your GitHub account name - especially when your account does not match your BLM username.  Once your organization administrator approves your membership, he/she will invite you to join the BLM organization.  Once you have accepted the invitation, publicize your membership [as follows](https://help.github.com/articles/publicizing-or-hiding-organization-membership/).  
 
-The exact publication process is being created and is the responsibility of the organization releasing code.  GSA and their Chief Technology Office (CTO) is leading an effort (to be published here)[https://open.gsa.gov/oss-policy/] with Security and Acquisition IT Offices in developing an automated code scan and release process to be published on GSA’s open source policy repository with further instructions for use.)  The US Digital Service is also working on overarching Government publishing policies.
+The exact **publication process** is being created and is the responsibility of the organization releasing code.  GSA and their Chief Technology Office (CTO) is leading an effort [to be published here](https://open.gsa.gov/oss-policy/) with Security and Acquisition IT Offices in developing an automated code scan and release process to be published on GSA’s open source policy repository with further instructions for use.)  The US Digital Service is also working on overarching Government publishing policies.
   
 **Join the Government Organization on GitHub**
 
@@ -40,7 +40,7 @@ Training on the use of Github is beyond the scope of this set of guidance, howev
 
 [BLM Source Code Policy](https://github.com/DOI-BLM/01-guidance/wiki/BLM-Source-Code-Policy) - Based on Consumer Financial Protection Bureau (CFPB) Source Code Policy  
 
-[18F Source Code Policy](https://github.com/18F/open-source-policy/blob/master/policy.md)
+[18F Source Code Policy](https://github.com/18F/open-source-policy/blob/master/policy.md) - GSA/18F Github repository for their open source policy
 
 [Code Review Guidelines](https://github.com/DOI-BLM/01-guidance/wiki/BLM-Code-Review-Guidelines) - Based on Consumer Financial Protection Bureau (CFPB) Code Review Guidelines  
 
