@@ -32,7 +32,7 @@ Another good idea once that’s done is to join the GitHub Government organizati
 ***
 **How does GitHub work?**
 ***
-Training on the use of Github is beyond the scope of this set of guidance, however, more info can be found on the [official GitHub Youtube channel](https://www.youtube.com/githubguides)
+Training on the use of Github is beyond the scope of this set of guidance, however, more info can be found on the [official GitHub Youtube channel](https://www.youtube.com/githubguides) and the [official DigitalGov YouTube channel] (https://www.youtube.com/channel/UC5V8jrK77-8gsa9RL_taG9A).  [DigitalGov University[(https://www.digitalgov.gov/digitalgov-university/) is also a good resource.
 ***
 **Other Guidance**  
 ***
