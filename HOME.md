@@ -44,7 +44,7 @@ Training on the use of Github is beyond the scope of this set of guidance, howev
 
 [BLM Source Code Policy](https://github.com/DOI-BLM/01-guidance/wiki/BLM-Source-Code-Policy) - Based on Consumer Financial Protection Bureau (CFPB) Source Code Policy
   
-[BLM GitHub Code of Conduct](https://github.com/DOI-BLM/01-guidance/blob/master/CODE_OF_CONDUCT.md)
+[BLM GitHub Code of Conduct](https://github.com/DOI-BLM/01-guidance/blob/master/CODE_OF_CONDUCT.md) - This Code of Conduct is distributed under a Creative Commons Attribution-ShareAlike license
 
 [18F Source Code Policy](https://github.com/18F/open-source-policy/blob/master/policy.md) - GSA/18F Github repository for their open source policy
 
