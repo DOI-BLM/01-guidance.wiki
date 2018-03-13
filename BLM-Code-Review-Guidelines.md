@@ -1,6 +1,6 @@
 # Code Review Guide
 
-> A friendly guide for reviewing code--and not each other--at BLM.  From the Consumer Financial Protection Bureau.
+> A friendly guide for reviewing code--and not each other--at BLM.  From the Consumer Financial Protection Bureau with some additions.
 
 ## Why reviews?
 
@@ -11,7 +11,6 @@ when reviewing code are to:
 - ensure a consistent quality in the codebase;
 - create an environment for sharing knowledge and developing skills;
 - encourage open communication between the entire team.
-
 
 ## Tips for a successful review
 
@@ -115,7 +114,7 @@ When reviewing code, you should be able to check off each of the following:
 - [ ] Is the usage of each function clear?
 - [ ] Have edge cases been considered and tested for?
 
-Use this bookmarklet code to add this checklist to your Pull Request comments: [Code Review Checklist](https://gist.github.com/cfarm/a4174fe6f775353a3115)
+Use this bookmarklet code to add this checklist to your Pull Request comments: [Code Review Checklist](https://gist.github.com/cfarm/a4174fe6f775353a3115).  The Open Web Application Security Project (OWASP) Code Review Project has also created a [Code Review Guide](https://www.owasp.org/index.php/File:OWASP_Code_Review_Guide_v2.pdf) that is a wonderful resource.
 
 ### Commenting on code
 
