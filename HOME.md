@@ -19,7 +19,7 @@ Accounts in Github are free and personal.  If you don't already have a personal 
 
 Once you have an account, associate your official BLM email address with your GitHub account.  This can be done by using either your existing or newly-created account.  Be sure your official email address is public.  Also, when taking any web-based actions on GitHub, make sure your primary email address is set to your official BLM email address (username@blm.gov).  
 
-Once your account is created, users are encouraged to use both two-factor (2FA) authentication and use SSH Keys when using GitHub to enhance security.  See (https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/)[here] for how to turn on 2FA, and (https://help.github.com/articles/connecting-to-github-with-ssh/)[here] for implementing SSH keys.
+Once your account is created, users are encouraged to use both two-factor (2FA) authentication and use SSH Keys when using GitHub to enhance security.  See [here](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) for how to turn on 2FA, and [here](https://help.github.com/articles/connecting-to-github-with-ssh/) for implementing SSH keys.
 
 **Join the BLM Organization on GitHub**  
 
