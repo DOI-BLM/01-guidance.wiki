@@ -38,6 +38,13 @@ Another good idea once that’s done is to join the GitHub Government organizati
 ***
 Training on the use of Github is beyond the scope of this set of guidance, however, more info can be found on the [official GitHub Youtube channel](https://www.youtube.com/githubguides) and the [official DigitalGov YouTube channel] (https://www.youtube.com/channel/UC5V8jrK77-8gsa9RL_taG9A).  [DigitalGov University](https://www.digitalgov.gov/digitalgov-university/) is also a good resource.
 ***
+
+***
+**Code Repository Management**
+***
+It is crucial that BLM keeps their home repository/organization clean and preened, whereby old code that is no longer used or maintained will be taken down.  In these cases, the BLM Github administration team will work with the code sponsors/owners to decide whether or not code should continue to be hosted.  In those cases where the code is to be taken down, it shall be archived pursuant to the [official GitHub instructions to archive repositories](https://help.github.com/en/articles/archiving-repositories).  It should also be noted that any and all code that is part of systems that are considered "investments" (see Capitol Planning and Investment Control - CPIC for definitions of what constitutes an investment) shall be properly disposed of according to those policies.
+***
+
 **Other Guidance**  
 ***
 [Privacy Impact Assessment](http://www.doi.gov/ocio/information_assurance/privacy/upload/GitHub-Adapted-PIA.pdf) - Department of Interior Adapted Privacy Impact Assessment for GitHub  
